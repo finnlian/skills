@@ -1,4 +1,0 @@
-interface:
-  display_name: "发版校验"
-  short_description: "对照线上与发布版本、上线计划，核查漏合、误合及线上修复丢失风险"
-  default_prompt: "使用 $release-audit 对比线上 master 和待发布 mirror，结合上线计划及需求核查发布风险，列出证据和重点回归场景。"

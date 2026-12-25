@@ -1,0 +1,4 @@
+interface:
+  display_name: "提测检查"
+  short_description: "逐项核对需求、原型与待测代码，标明仅本地实现、缺陷证据和验证缺口"
+  default_prompt: "使用 $check-test 对照需求文档和原型核对当前工作区，标出仅本地实现的内容、影响提测的问题和重点测试用例。"
